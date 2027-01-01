@@ -1,22 +1,12 @@
 # Decoy222 subscription
 
-این ریپو یک کپی از ساب اصلی است. فایل `output.txt` در
-[my-config-updatertttt](https://github.com/mahdisandughdaran-sys/my-config-updatertttt)
-هیچ‌وقت از اینجا نوشته نمی‌شود.
+فایل `decoy222.txt` داخل این ریپو فقط همان خروجی اول است و خودش آپدیت نمی‌شود.
+توکن مجوز `workflow` نداشت، برای همین اکشن زمان‌بندی این ریپو را گیت‌هاب قبول نکرد.
 
-لینک ساب Decoy222:
+نسخه‌ای که هر ۸ ساعت با ساب اصلی تازه می‌شود اینجاست. `output.txt` اصلی دست نمی‌خورد:
 
 ```
-https://raw.githubusercontent.com/mahdisandughdaran-sys/decoy222-sub/main/decoy222.txt
+https://raw.githubusercontent.com/mahdisandughdaran-sys/my-config-updatertttt/main/decoy222.txt
 ```
 
-`convert.py` ساب اصلی را می‌خواند. روی `vless` و `trojan` پارامتر
-`dialMode=Decoy222.auto.chatgpt.com` اضافه می‌شود و داخل JSON کانفیگ‌های
-`vmess` فیلد `dialMode` گذاشته می‌شود. `ss` و `wireguard` و `hysteria` و
-`tuic` دست نخورده می‌مانند، چون Decoy222 فقط روی TCP که اولش TLS است کار می‌کند.
-
-این لینک را در PattNG یا PattN بگذار. v2rayNG معمولی این پارامتر را نمی‌فهمد.
-
-برای تازه‌سازی خودکار، فایل `ci/update.yml` را به
-`.github/workflows/update.yml` منتقل کن. توکنی که این ریپو را ساخت مجوز
-`workflow` نداشت، برای همین خودِ اکشن هنوز فعال نشده است.
+این لینک را در PattNG یا PattN بگذار. v2rayNG معمولی پارامتر `dialMode` را نمی‌فهمد.
